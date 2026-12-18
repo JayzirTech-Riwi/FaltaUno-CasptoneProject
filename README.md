@@ -55,7 +55,7 @@ To keep the repository clean and avoid code conflicts on the remote server, the 
 - **Code Review**
 Clone the repository:
   ```bash
-  git clone [https://github.com/JayzirTech/FaltaUno-CasptoneProject.git](https://github.com/JayzirTech/FaltaUno-CasptoneProject.git)
+  git clone [https://github.com/JayzirTech-Riwi/FaltaUno-CasptoneProject.git](https://github.com/JayzirTech-Riwi/FaltaUno-CasptoneProject.git)
 
 > [!note]
 > ⚠️ Using `git clone` will only allow you to obtain the project's source code, but you won't be able to run the application because you won't have access to the database. To see the application in action, go to the following link: [FaltaUno - Proyecto Integrador RIWI](https://cambiadigital.co/faltauno-app/). Log in using the email address: **carlos@demo.co** and the password: **faltauno123** to access the application.
